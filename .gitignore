@@ -61,3 +61,6 @@ flutter/web/
 # Local git worktrees
 .worktrees/
 flutter/*.sh
+
+# Logo RSS wkompilowane w program
+!res/rss-avatar.png
