@@ -104,7 +104,7 @@ class _DesktopServerPageState extends State<DesktopServerPage>
                   Container(
                     decoration: BoxDecoration(
                         border:
-                            Border.all(color: MyTheme.color(context).border!)),
+                            Border.all(color: const Color(0xFF2A426A))),
                     child: body,
                   ));
         },

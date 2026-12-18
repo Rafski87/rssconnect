@@ -55,6 +55,40 @@ HICON LoadCustomIcon() {
 
 using EnableNonClientDpiScaling = BOOL __stdcall(HWND hwnd);
 
+// RSSConnect: Windows paints a one pixel caption line above borderless windows.
+// With the light system theme it is white, so use the colors of the RSS theme.
+// Older Windows versions ignore attributes they do not know.
+using DwmSetWindowAttributeFn = HRESULT(WINAPI*)(HWND, DWORD, LPCVOID, DWORD);
+
+void ApplyRssFrame(HWND hwnd) {
+  static const DwmSetWindowAttributeFn set_attribute = []() {
+    HMODULE dwm = LoadLibraryExW(L"dwmapi.dll", nullptr,
+                                 LOAD_LIBRARY_SEARCH_SYSTEM32);
+    return dwm ? reinterpret_cast<DwmSetWindowAttributeFn>(
+                     GetProcAddress(dwm, "DwmSetWindowAttribute"))
+               : nullptr;
+  }();
+  if (set_attribute == nullptr) {
+    return;
+  }
+  const BOOL dark = TRUE;
+  const COLORREF caption = RGB(9, 17, 34);
+  const COLORREF border = RGB(42, 66, 106);
+  set_attribute(hwnd, 20 /* DWMWA_USE_IMMERSIVE_DARK_MODE */, &dark,
+                sizeof(dark));
+  set_attribute(hwnd, 34 /* DWMWA_BORDER_COLOR */, &border, sizeof(border));
+  set_attribute(hwnd, 35 /* DWMWA_CAPTION_COLOR */, &caption, sizeof(caption));
+}
+
+// Session windows are created by a plugin on this thread, so they get the same
+// colors when they are activated.
+LRESULT CALLBACK RssFrameHook(int code, WPARAM wparam, LPARAM lparam) {
+  if (code == HCBT_ACTIVATE) {
+    ApplyRssFrame(reinterpret_cast<HWND>(wparam));
+  }
+  return CallNextHookEx(nullptr, code, wparam, lparam);
+}
+
 // Scale helper to convert logical scaler values to physical using passed in
 // scale factor
 int Scale(int source, double scale_factor) {
@@ -181,6 +215,11 @@ bool Win32Window::CreateAndShow(const std::wstring& title,
   if (!window) {
     return false;
   }
+
+  ApplyRssFrame(window);
+  static const HHOOK frame_hook =
+      SetWindowsHookExW(WH_CBT, RssFrameHook, nullptr, GetCurrentThreadId());
+  (void)frame_hook;
 
   if (!showOnTaskBar) {
     // hide from taskbar
