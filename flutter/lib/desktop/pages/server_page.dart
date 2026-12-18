@@ -455,6 +455,58 @@ class _CmHeaderState extends State<_CmHeader>
   @override
   Widget build(BuildContext context) {
     super.build(context);
+    return Obx(() => _buildCard(
+        gFFI.serverModel.tabController.state.value.tabs.length == 1 &&
+            !kUseCompatibleUiMode));
+  }
+
+  // RSSConnect: without the tab bar the card itself moves and closes the window.
+  Widget _buildCard(bool single) {
+    final card = _buildCardBody(single);
+    if (!single) return card;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onPanStart: (_) => windowManager.startDragging(),
+      child: Stack(children: [
+        card,
+        Positioned(
+          top: 16,
+          right: 11,
+          child: Row(children: [
+            if (client.authorized)
+              _windowButton(
+                  Icons.remove, 'Minimize', () => windowManager.minimize()),
+            _windowButton(Icons.close, 'Close', () {
+              _cmClosedByOperator = true;
+              windowManager.close();
+            }),
+          ]),
+        ),
+      ]),
+    );
+  }
+
+  Widget _windowButton(IconData icon, String tip, VoidCallback onTap) {
+    return Tooltip(
+      message: translate(tip),
+      waitDuration: Duration(seconds: 1),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          customBorder: CircleBorder(),
+          hoverColor: Colors.white24,
+          onTap: onTap,
+          child: SizedBox(
+            width: 26,
+            height: 26,
+            child: Icon(icon, size: 17, color: Colors.white),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildCardBody(bool single) {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(10.0),
@@ -493,7 +545,12 @@ class _CmHeaderState extends State<_CmHeader>
                     overflow: TextOverflow.ellipsis,
                   ),
                   maxLines: 1,
-                )),
+                )).marginOnly(
+                    right: !single
+                        ? 0
+                        : client.authorized
+                            ? 54
+                            : 28),
                 FittedBox(
                   child: Text(
                     "(${client.peerId})",
@@ -572,7 +629,7 @@ class _CmHeaderState extends State<_CmHeader>
                   ? 'assets/file_transfer.svg'
                   : 'assets/chat2.svg'),
               splashRadius: kDesktopIconButtonSplashRadius,
-            ),
+            ).marginOnly(top: single ? 30 : 0),
           )
         ],
       ),
@@ -625,9 +682,9 @@ class _PrivilegeBoard extends StatefulWidget {
 class _PrivilegeBoardState extends State<_PrivilegeBoard> {
   late final client = widget.client;
   Widget buildPermissionIcon(bool enabled, IconData iconData,
-      Function(bool)? onTap, String tooltipText,
+      Function(bool)? onTap, String tooltipText, String caption,
       {required bool canModify}) {
-    return Tooltip(
+    final tile = Tooltip(
       message: "$tooltipText: ${enabled ? "ON" : "OFF"}",
       waitDuration: Duration.zero,
       child: Container(
@@ -657,6 +714,25 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
         ),
       ),
     );
+
+    // RSSConnect: an icon alone is not clear to everyone, so it has a caption.
+    return Column(
+      children: [
+        Expanded(child: SizedBox(width: double.infinity, child: tile)),
+        SizedBox(
+          height: 16,
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              translate(caption),
+              style: TextStyle(
+                  fontSize: 10.5,
+                  color: enabled ? null : Colors.grey),
+            ),
+          ),
+        ),
+      ],
+    );
   }
 
   @override
@@ -668,7 +744,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
             'N';
     return Container(
       width: double.infinity,
-      height: 160.0,
+      height: 194.0,
       margin: EdgeInsets.all(5.0),
       padding: EdgeInsets.all(5.0),
       decoration: BoxDecoration(
@@ -694,6 +770,8 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
           Expanded(
             child: GridView.count(
               crossAxisCount: crossAxisCount,
+              childAspectRatio: 0.8,
+              physics: NeverScrollableScrollPhysics(),
               padding: EdgeInsets.symmetric(horizontal: spacing),
               mainAxisSpacing: spacing,
               crossAxisSpacing: spacing,
@@ -712,6 +790,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable audio'),
+                        'Audio',
                         canModify: canModifyPermission,
                       ),
                       buildPermissionIcon(
@@ -727,6 +806,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable recording session'),
+                        'Recording',
                         canModify: canModifyPermission,
                       ),
                     ]
@@ -744,6 +824,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable keyboard/mouse'),
+                        'Control',
                         canModify: canModifyPermission,
                       ),
                       buildPermissionIcon(
@@ -759,6 +840,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable clipboard'),
+                        'Clipboard',
                         canModify: canModifyPermission,
                       ),
                       buildPermissionIcon(
@@ -774,6 +856,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable audio'),
+                        'Audio',
                         canModify: canModifyPermission,
                       ),
                       buildPermissionIcon(
@@ -789,6 +872,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable file copy and paste'),
+                        'Files',
                         canModify: canModifyPermission,
                       ),
                       buildPermissionIcon(
@@ -804,6 +888,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable remote restart'),
+                        'Restart',
                         canModify: canModifyPermission,
                       ),
                       buildPermissionIcon(
@@ -819,6 +904,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                           });
                         },
                         translate('Enable recording session'),
+                        'Recording',
                         canModify: canModifyPermission,
                       ),
                       // only windows support block input
@@ -836,6 +922,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                             });
                           },
                           translate('Enable blocking user input'),
+                          'Block input',
                           canModify: canModifyPermission,
                         ),
                       if (bind.mainSupportedPrivacyModeImpls() != '[]')
@@ -852,6 +939,7 @@ class _PrivilegeBoardState extends State<_PrivilegeBoard> {
                             });
                           },
                           translate('Enable privacy mode'),
+                          'Privacy',
                           canModify: canModifyPermission,
                         )
                     ],

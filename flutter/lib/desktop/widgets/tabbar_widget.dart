@@ -526,7 +526,9 @@ class _DesktopTabState extends State<DesktopTab>
     return Column(children: [
       Obx(() {
         if (stateGlobal.showTabBar.isTrue &&
-            !(kUseCompatibleUiMode && isHideSingleItem())) {
+            !(kUseCompatibleUiMode && isHideSingleItem()) &&
+            // RSSConnect: one client needs no tab bar, its card has the window buttons.
+            !(tabType == DesktopTabType.cm && state.value.tabs.length == 1)) {
           final showBottomDivider = _showTabBarBottomDivider(tabType);
           return SizedBox(
             height: _kTabBarHeight,
@@ -991,9 +993,6 @@ class _ListView extends StatelessWidget {
             : state.value.tabs.asMap().entries.map((e) {
                 final index = e.key;
                 final tab = e.value;
-                // RSSConnect: a single client in the connection window is a plain title, not a tab.
-                final plain = controller.tabType == DesktopTabType.cm &&
-                    state.value.tabs.length == 1;
                 final label = labelGetter == null
                     ? Rx<String>(tab.label)
                     : labelGetter!(tab.label);
@@ -1024,12 +1023,10 @@ class _ListView extends StatelessWidget {
                     tabBuilder: tabBuilder,
                     tabMenuBuilder: tabMenuBuilder,
                     maxLabelWidth: maxLabelWidth,
-                    selectedTabBackgroundColor: plain
-                        ? Colors.transparent
-                        : selectedTabBackgroundColor ??
-                            MyTheme.tabbar(context).selectedTabBackgroundColor,
+                    selectedTabBackgroundColor: selectedTabBackgroundColor ??
+                        MyTheme.tabbar(context).selectedTabBackgroundColor,
                     unSelectedTabBackgroundColor: unSelectedTabBackgroundColor,
-                    selectedBorderColor: plain ? null : selectedBorderColor,
+                    selectedBorderColor: selectedBorderColor,
                   ),
                 );
                 return GestureDetector(
