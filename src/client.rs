@@ -3794,6 +3794,9 @@ impl LoginConfigHandler {
         };
         let mut avatar = get_builtin_option(keys::OPTION_AVATAR);
         if avatar.is_empty() {
+            avatar = crate::rss_brand::avatar();
+        }
+        if avatar.is_empty() {
             avatar = serde_json::from_str::<serde_json::Value>(&LocalConfig::get_option(
                 "user_info",
             ))
@@ -3807,6 +3810,9 @@ impl LoginConfigHandler {
         }
         avatar = resolve_avatar_url(avatar);
         let mut display_name = get_builtin_option(keys::OPTION_DISPLAY_NAME);
+        if display_name.is_empty() {
+            display_name = crate::rss_brand::display_name();
+        }
         if display_name.is_empty() {
             display_name =
                 serde_json::from_str::<serde_json::Value>(&LocalConfig::get_option("user_info"))

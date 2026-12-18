@@ -2648,6 +2648,12 @@ class _AboutState extends State<_About> {
               const SizedBox(
                 height: 8.0,
               ),
+              InkWell(
+                  onTap: () => launchUrlString('https://github.com/RSS_SOURCE_REPO'),
+                  child: const Text(
+                    'RSSConnect: zmodyfikowany RustDesk 1.5.5 (AGPL-3.0). Kod źródłowy',
+                    style: linkStyle,
+                  ).marginSymmetric(vertical: 4.0)),
               SelectionArea(
                   child: Text('${translate('Version')}: $version')
                       .marginSymmetric(vertical: 4.0)),
