@@ -83,14 +83,14 @@ fn make_tray() -> hbb_common::ResultType<()> {
     let tooltip = |count: usize| {
         if count == 0 {
             format!(
-                "{} {}",
-                crate::get_app_name(),
+                "{}\n{}",
+                crate::rss_brand::PANEL_NAME,
                 translate("Service is running".to_owned()),
             )
         } else {
             format!(
                 "{} - {}\n{}",
-                crate::get_app_name(),
+                crate::rss_brand::PANEL_NAME,
                 translate("Ready".to_owned()),
                 translate("{".to_string() + &format!("{count}") + "} sessions"),
             )
@@ -116,7 +116,9 @@ fn make_tray() -> hbb_common::ResultType<()> {
             // dialog, I found on one user's desktop, but no idea why, Windows is shit.
             // Use `run_me` instead.
             // `allow_multiple_instances` in `flutter/windows/runner/main.cpp` allows only one instance without args.
-            crate::run_me::<&str>(vec![]).ok();
+            if !crate::rss_brand::open_panel() {
+                crate::run_me::<&str>(vec![]).ok();
+            }
         }
         #[cfg(target_os = "linux")]
         {

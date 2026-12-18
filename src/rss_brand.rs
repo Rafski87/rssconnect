@@ -2,6 +2,8 @@
 use hbb_common::config;
 
 pub const APP_NAME: &str = "RSSConnect";
+/// Nazwa programu widoczna dla użytkownika przy ikonie obok zegara.
+pub const PANEL_NAME: &str = "RSS Remote Office Connect";
 const AVATAR: &[u8] = include_bytes!("../res/rss-avatar.png");
 
 /// Ustawia nazwę programu i ciemny motyw. Wywoływane przed wczytaniem konfiguracji.
@@ -11,6 +13,20 @@ pub fn apply() {
         .write()
         .unwrap()
         .insert("theme".to_owned(), "dark".to_owned());
+}
+
+/// Otwiera program RSS Remote Office Connect zainstalowany dla całego komputera.
+/// Folder jest chroniony przez Windows. Gdy programu tam nie ma, zwraca false.
+#[cfg(windows)]
+pub fn open_panel() -> bool {
+    let dir = std::env::var_os("ProgramW6432")
+        .or_else(|| std::env::var_os("ProgramFiles"))
+        .unwrap_or_else(|| "C:\\Program Files".into());
+    let exe = std::path::Path::new(&dir)
+        .join("RSS Company")
+        .join("Remote Office Connect")
+        .join("RSS-Remote-Office-Connect.exe");
+    exe.is_file() && std::process::Command::new(exe).spawn().is_ok()
 }
 
 fn brand_file(name: &str) -> Option<std::path::PathBuf> {
