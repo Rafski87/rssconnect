@@ -991,6 +991,9 @@ class _ListView extends StatelessWidget {
             : state.value.tabs.asMap().entries.map((e) {
                 final index = e.key;
                 final tab = e.value;
+                // RSSConnect: a single client in the connection window is a plain title, not a tab.
+                final plain = controller.tabType == DesktopTabType.cm &&
+                    state.value.tabs.length == 1;
                 final label = labelGetter == null
                     ? Rx<String>(tab.label)
                     : labelGetter!(tab.label);
@@ -1021,10 +1024,12 @@ class _ListView extends StatelessWidget {
                     tabBuilder: tabBuilder,
                     tabMenuBuilder: tabMenuBuilder,
                     maxLabelWidth: maxLabelWidth,
-                    selectedTabBackgroundColor: selectedTabBackgroundColor ??
-                        MyTheme.tabbar(context).selectedTabBackgroundColor,
+                    selectedTabBackgroundColor: plain
+                        ? Colors.transparent
+                        : selectedTabBackgroundColor ??
+                            MyTheme.tabbar(context).selectedTabBackgroundColor,
                     unSelectedTabBackgroundColor: unSelectedTabBackgroundColor,
-                    selectedBorderColor: selectedBorderColor,
+                    selectedBorderColor: plain ? null : selectedBorderColor,
                   ),
                 );
                 return GestureDetector(
