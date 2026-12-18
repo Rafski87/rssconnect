@@ -851,6 +851,10 @@ class _RemoteToolbarState extends State<RemoteToolbar> {
             'Y') {
       toolbarItems.add(_KeyboardMenu(id: widget.id, ffi: widget.ffi));
     }
+    // RSSConnect: files are used often, so they get their own button.
+    if (widget.ffi.connType == ConnType.defaultConn && !isWeb) {
+      toolbarItems.add(_FileTransferMenu(id: widget.id, ffi: widget.ffi));
+    }
     toolbarItems.add(_ChatMenu(id: widget.id, ffi: widget.ffi));
     if (!isWeb) {
       toolbarItems.add(_VoiceCallMenu(id: widget.id, ffi: widget.ffi));
@@ -2973,6 +2977,38 @@ class _VoiceCallMenu extends StatelessWidget {
       onPressed: () => bind.sessionCloseVoiceCall(sessionId: ffi.sessionId),
       color: _ToolbarTheme.redColor,
       hoverColor: _ToolbarTheme.hoverRedColor,
+    );
+  }
+}
+
+class _FileTransferMenu extends StatelessWidget {
+  final String id;
+  final FFI ffi;
+  const _FileTransferMenu({Key? key, required this.id, required this.ffi})
+      : super(key: key);
+
+  @override
+  Widget build(BuildContext context) {
+    return _IconMenuButton(
+      icon: SizedBox(
+        width: _ToolbarTheme.buttonSize,
+        height: _ToolbarTheme.buttonSize,
+        child: const Icon(Icons.drive_file_move_rounded,
+            color: Colors.white, size: 21),
+      ),
+      tooltip: 'Transfer file',
+      onPressed: () {
+        final connToken = bind.sessionGetConnToken(sessionId: ffi.sessionId);
+        connect(context, id,
+            // Same login as this session: approval stays approval, no password prompt.
+            loginMethod: bind.sessionGetCommonSync(
+                    sessionId: ffi.sessionId, key: 'login_method', param: '') ??
+                '',
+            isFileTransfer: true,
+            connToken: connToken);
+      },
+      color: _ToolbarTheme.blueColor,
+      hoverColor: _ToolbarTheme.hoverBlueColor,
     );
   }
 }

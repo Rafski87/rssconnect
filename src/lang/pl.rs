@@ -14,7 +14,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Service is not running", "Usługa nie jest uruchomiona"),
         ("not_ready_status", "Brak gotowości"),
         ("Control Remote Desktop", "Steruj pulpitem zdalnym"),
-        ("Transfer file", "Transfer plików"),
+        ("Transfer file", "Prześlij pliki"),
         ("Connect", "Połącz"),
         ("Recent sessions", "Ostatnie sesje"),
         ("Address book", "Książka adresowa"),
