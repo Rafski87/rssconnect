@@ -7,7 +7,7 @@ gi.require_version("Gdk", "3.0")
 gi.require_version("Gtk", "3.0")
 from gi.repository import Gdk, GdkPixbuf, GLib, Gio, Gtk
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 HERE = os.path.dirname(os.path.realpath(__file__))
 ENGINE = os.environ.get("RSS_POMOC_SILNIK") or os.path.join(HERE, "silnik", "rssconnect")
 T = {
