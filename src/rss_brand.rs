@@ -4,6 +4,8 @@ use hbb_common::config;
 pub const APP_NAME: &str = "RSSConnect";
 /// Nazwa programu widoczna dla użytkownika przy ikonie obok zegara.
 pub const PANEL_NAME: &str = "RSS Remote Office Connect";
+/// Parametr, którym RSS Remote Office Connect otwiera okno silnika celowo (logowanie).
+pub const WINDOW_ARG: &str = "--rss-okno";
 const AVATAR: &[u8] = include_bytes!("../res/rss-avatar.png");
 
 /// Ustawia nazwę programu i ciemny motyw. Wywoływane przed wczytaniem konfiguracji.

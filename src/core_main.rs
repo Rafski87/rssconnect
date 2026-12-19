@@ -71,6 +71,8 @@ pub fn core_main() -> Option<CoreMainAction> {
     let mut _is_quick_support = false;
     let mut _is_flutter_invoke_new_connection = false;
     let mut no_server = false;
+    #[cfg(windows)]
+    let mut _rss_window = false;
     let mut arg_exe = Default::default();
     for arg in std::env::args() {
         if i == 0 {
@@ -99,6 +101,11 @@ pub fn core_main() -> Option<CoreMainAction> {
                 _is_quick_support = true;
             } else if arg == "--no-server" {
                 no_server = true;
+            } else if cfg!(windows) && arg == crate::rss_brand::WINDOW_ARG {
+                #[cfg(windows)]
+                {
+                    _rss_window = true;
+                }
             } else {
                 args.push(arg);
             }
@@ -146,6 +153,20 @@ pub fn core_main() -> Option<CoreMainAction> {
         return core_main_invoke_new_connection(std::env::args()).map(CoreMainAction::StartUi);
     }
     let click_setup = cfg!(windows) && args.is_empty() && crate::common::is_setup(&arg_exe);
+    // RSS Company, 2026-12-19: zainstalowany silnik uruchomiony bez parametrów (skrót, naprawa
+    // usługi) otwiera RSS Remote Office Connect zamiast własnego okna.
+    #[cfg(windows)]
+    if args.is_empty()
+        && !click_setup
+        && !_rss_window
+        && !_is_elevate
+        && !_is_run_as_system
+        && !_is_quick_support
+        && crate::platform::is_cur_exe_the_installed()
+        && crate::rss_brand::open_panel()
+    {
+        return None;
+    }
     if click_setup && !config::is_disable_installation() {
         args.push("--install".to_owned());
         flutter_args.push("--install".to_string());
