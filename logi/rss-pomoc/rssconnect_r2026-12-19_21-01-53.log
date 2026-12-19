@@ -1,0 +1,32 @@
+[2026-12-19 21:01:53.964656 +00:00] WARN [libs/hbb_common/src/config.rs:797] ID is invalid, generating new one
+[2026-12-19 21:01:53.964863 +00:00] INFO [src/server.rs:672] DISPLAY=Ok(":21")
+[2026-12-19 21:01:53.964877 +00:00] INFO [src/server.rs:673] XAUTHORITY=Err(NotPresent)
+[2026-12-19 21:01:53.964966 +00:00] INFO [libs/hbb_common/src/config.rs:1225] Generated id 437373409
+[2026-12-19 21:01:53.965102 +00:00] DEBUG [src/server.rs:876] #tries of ipc service connection: 3
+[2026-12-19 21:01:53.965591 +00:00] WARN [src/common.rs:2842] Failed to bind IPv6 socket: Network is unreachable (os error 101)
+[2026-12-19 21:01:53.965825 +00:00] INFO [src/common.rs:748] Testing nat ...
+[2026-12-19 21:01:53.974408 +00:00] ERROR [src/common.rs:2894] Failed to get public IPv6 address: UDP socket error
+[2026-12-19 21:01:53.991794 +00:00] INFO [libs/scrap/src/common/codec.rs:1027] cpu num: 4, cpu loadavg: 0.64, available memory: 14G, codec thread: 2
+[2026-12-19 21:01:53.992274 +00:00] INFO [src/ipc.rs:776] Started ipc server at path: /tmp/RSSConnect-1001/ipc
+[2026-12-19 21:01:53.992380 +00:00] INFO [src/rendezvous_mediator.rs:1424] Direct server listening on: Some(Ok([::]:21118))
+[2026-12-19 21:01:53.992399 +00:00] INFO [src/rendezvous_mediator.rs:696] start rendezvous mediator of rs-ny.rustdesk.com
+[2026-12-19 21:01:53.992634 +00:00] INFO [src/rendezvous_mediator.rs:417] start udp: rs-ny.rustdesk.com:21116
+[2026-12-19 21:01:53.999892 +00:00] INFO [libs/scrap/src/common/hwcodec.rs:526] set hwcodec config
+[2026-12-19 21:01:53.999898 +00:00] DEBUG [libs/scrap/src/common/hwcodec.rs:527] HwCodecConfig { signature: 0, ram_encode: [], ram_decode: [CodecInfo { name: "h264", mc_name: None, format: H264, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }, CodecInfo { name: "hevc", mc_name: None, format: H265, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }] }
+[2026-12-19 21:01:54.130022 +00:00] INFO [libs/scrap/src/common/codec.rs:1140] av1 time: key: 23.638669ms, non-key: 8.094131ms, consume: 135.767342ms
+[2026-12-19 21:01:54.266560 +00:00] INFO [src/server.rs:978] #1 try: failed to connect to ipc_service
+[2026-12-19 21:01:54.867317 +00:00] INFO [src/server.rs:978] #2 try: failed to connect to ipc_service
+[2026-12-19 21:01:54.939847 +00:00] INFO [src/rendezvous_mediator.rs:1453] direct access from [::ffff:127.0.0.1]:34739
+[2026-12-19 21:01:54.939953 +00:00] INFO [libs/hbb_common/src/config.rs:1286] Generated new keypair for id: 
+[2026-12-19 21:01:54.940221 +00:00] DEBUG [src/server/connection.rs:1602] #1627 Connection opened from 127.0.0.1:34739.
+[2026-12-19 21:01:54.997133 +00:00] INFO [libs/scrap/src/common/hwcodec.rs:745] Check hwcodec config, exit with: exit status: 0
+[2026-12-19 21:01:55.034311 +00:00] DEBUG [libs/hbb_common/src/udp.rs:68] Receive buf size of udp 0.0.0.0:0: Ok(1048576)
+[2026-12-19 21:01:55.035411 +00:00] INFO [src/rendezvous_mediator.rs:1352] register_pk of rs-ny due to key not confirmed
+[2026-12-19 21:01:55.124449 +00:00] DEBUG [libs/hbb_common/src/config.rs:1138] Update rendezvous_server in config to rs-ny.rustdesk.com:21116
+[2026-12-19 21:01:55.124459 +00:00] DEBUG [libs/hbb_common/src/config.rs:1139] {"rs-ny.rustdesk.com:21116": 89039}
+[2026-12-19 21:01:55.125104 +00:00] DEBUG [src/rendezvous_mediator.rs:463] Latency of rs-ny.rustdesk.com:21116: 89.039ms
+[2026-12-19 21:01:55.768190 +00:00] INFO [src/server.rs:978] #3 try: failed to connect to ipc_service
+[2026-12-19 21:01:55.768204 +00:00] WARN [src/server.rs:986] skipped config sync
+[2026-12-19 21:01:56.839814 +00:00] DEBUG [src/common.rs:776] Got nat response from rs-ny.rustdesk.com:21116: port=27843
+[2026-12-19 21:01:57.091347 +00:00] DEBUG [src/common.rs:776] Got nat response from rs-ny.rustdesk.com:21115: port=27842
+[2026-12-19 21:01:57.091791 +00:00] INFO [src/common.rs:795] Tested nat type: SYMMETRIC in 3.125949668s

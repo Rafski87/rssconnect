@@ -1,0 +1,25 @@
+[2026-12-19 21:01:06.235684 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_local.toml': Failed to load configuration file
+[2026-12-19 21:01:06.269359 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:06.330224 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect.toml': Failed to load configuration file
+[2026-12-19 21:01:06.330241 +00:00] WARN [libs/hbb_common/src/config.rs:797] ID is invalid, generating new one
+[2026-12-19 21:01:06.330337 +00:00] INFO [libs/hbb_common/src/config.rs:1225] Generated id 437373409
+[2026-12-19 21:01:06.330380 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store  config: Failed to create directory
+[2026-12-19 21:01:06.986279 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:06.986326 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file
+[2026-12-19 21:01:06.986456 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.123999 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.125693 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.125788 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.152844 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:07.153015 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.156332 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.156430 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.156599 +00:00] INFO [src/flutter.rs:1425] Session 127.0.0.1:21118 start, use texture render: true
+[2026-12-19 21:01:07.157545 +00:00] DEBUG [src/client/io_loop.rs:270] get cliprdr client for conn_id 1
+[2026-12-19 21:01:07.157884 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.158305 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:07.158679 +00:00] WARN [src/trusted_devices/client.rs:97] Trusted-device credential unavailable; using normal authentication for this connection: Failed to load configuration file
+[2026-12-19 21:01:08.163234 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:08.165973 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:08.165992 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file
+[2026-12-19 21:01:08.166102 +00:00] ERROR [libs/hbb_common/src/config.rs:1872] Failed to read peer config '127.0.0.1:21118'; skipping save: Failed to load configuration file

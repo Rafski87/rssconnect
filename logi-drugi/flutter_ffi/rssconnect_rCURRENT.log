@@ -1,0 +1,65 @@
+[2026-12-19 21:01:28.916176 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_local.toml': Failed to load configuration file
+[2026-12-19 21:01:28.949955 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:29.007969 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect.toml': Failed to load configuration file
+[2026-12-19 21:01:29.007998 +00:00] WARN [libs/hbb_common/src/config.rs:797] ID is invalid, generating new one
+[2026-12-19 21:01:29.008109 +00:00] INFO [libs/hbb_common/src/config.rs:1225] Generated id 437373409
+[2026-12-19 21:01:29.008155 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store  config: Failed to create directory
+[2026-12-19 21:01:29.166399 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.166440 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file
+[2026-12-19 21:01:29.166583 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.290616 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.292159 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.292265 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.321089 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:29.321242 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.324508 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.324602 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.324735 +00:00] INFO [src/flutter.rs:1425] Session 127.0.0.1:21118 start, use texture render: true
+[2026-12-19 21:01:29.325848 +00:00] DEBUG [src/client/io_loop.rs:270] get cliprdr client for conn_id 1
+[2026-12-19 21:01:29.326193 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.326193 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.326605 +00:00] WARN [src/trusted_devices/client.rs:97] Trusted-device credential unavailable; using normal authentication for this connection: Failed to load configuration file
+[2026-12-19 21:01:29.354877 +00:00] DEBUG [src/ui_session_interface.rs:1817] handle_peer_info :PeerInfo { username: "", hostname: "runnervmdxvd2", platform: "Linux", displays: [DisplayInfo { x: 0, y: 0, width: 1280, height: 800, name: "screen", online: true, cursor_embedded: false, original_resolution: MessageField(Some(Resolution { width: 1280, height: 800, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), scale: 1.0, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }], current_display: 0, sas_enabled: false, version: "1.5.5", features: MessageField(Some(Features { privacy_mode: false, terminal: true, port_forward_mux: false, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), encoding: MessageField(Some(SupportedEncoding { h264: false, h265: false, vp8: true, av1: true, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h265: false, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), resolutions: MessageField(Some(SupportedResolutions { resolutions: [Resolution { width: 1280, height: 800, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }], special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), platform_additions: "{\"has_file_clipboard\":true,\"support_view_camera\":true}", windows_sessions: MessageField(None), special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-19 21:01:29.355099 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.355238 +00:00] ERROR [libs/hbb_common/src/config.rs:1872] Failed to read peer config '127.0.0.1:21118'; skipping save: Failed to load configuration file
+[2026-12-19 21:01:29.355245 +00:00] INFO [src/client.rs:3759] peer info supported_encoding:SupportedEncoding { h264: false, h265: false, vp8: true, av1: true, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h265: false, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-19 21:01:29.355299 +00:00] INFO [src/clipboard.rs:1026] Subscribe clipboard listener: client-clipboard
+[2026-12-19 21:01:29.355302 +00:00] INFO [src/clipboard.rs:1036] Start clipboard listener thread
+[2026-12-19 21:01:29.355359 +00:00] DEBUG [src/clipboard.rs:1118] Clipboard listener started
+[2026-12-19 21:01:29.355581 +00:00] INFO [src/clipboard.rs:1062] Clipboard listener thread started
+[2026-12-19 21:01:29.355586 +00:00] INFO [src/clipboard.rs:1065] Clipboard listener subscribed: client-clipboard
+[2026-12-19 21:01:29.355588 +00:00] INFO [src/client.rs:1945] Start client clipboard loop
+[2026-12-19 21:01:29.400107 +00:00] INFO [src/client/io_loop.rs:1722] Received first video frame
+[2026-12-19 21:01:29.401169 +00:00] ERROR [src/client.rs:4227] Failed to get hwcodec config: No such file or directory (os error 2), elapsed: 47.24µs
+[2026-12-19 21:01:29.401201 +00:00] INFO [src/client.rs:2668] new video handler for display #0, format: AV1, luid: None
+[2026-12-19 21:01:29.401204 +00:00] INFO [libs/scrap/src/common/codec.rs:502] try create new decoder, format: AV1, _luid: None
+[2026-12-19 21:01:29.401448 +00:00] INFO [libs/scrap/src/common/codec.rs:1027] cpu num: 4, cpu loadavg: 0.63, available memory: 14G, codec thread: 2
+[2026-12-19 21:01:29.401464 +00:00] INFO [libs/scrap/src/common/codec.rs:597] create AV1 decoder success
+[2026-12-19 21:01:29.408388 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.408901 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:29.440283 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file
+[2026-12-19 21:01:29.491049 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file
+[2026-12-19 21:01:29.494433 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:29.494463 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:29.496318 +00:00] DEBUG [src/keyboard.rs:197] [grab] Run(0x90a7cb282a74b0d9dc7b26356cec2c8): prev_owner=none, mode=map
+[2026-12-19 21:01:30.355251 +00:00] ERROR [libs/hbb_common/src/config.rs:766] Failed to store _local config: Failed to create directory
+[2026-12-19 21:01:30.357928 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:30.357944 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file
+[2026-12-19 21:01:53.937584 +00:00] INFO [src/client/io_loop.rs:319] Reset by the peer
+[2026-12-19 21:01:53.937657 +00:00] DEBUG [src/client/io_loop.rs:428] Exit io_loop of id=127.0.0.1:21118
+[2026-12-19 21:01:53.937701 +00:00] INFO [src/clipboard.rs:1088] Unsubscribe clipboard listener: client-clipboard
+[2026-12-19 21:01:53.937710 +00:00] INFO [src/clipboard.rs:1099] Stop clipboard listener thread
+[2026-12-19 21:01:53.937743 +00:00] DEBUG [src/client.rs:1968] Clipboard listener stopped
+[2026-12-19 21:01:53.937772 +00:00] DEBUG [src/clipboard.rs:1122] Clipboard listener stopped
+[2026-12-19 21:01:53.937780 +00:00] INFO [src/client.rs:1982] Stop client clipboard loop
+[2026-12-19 21:01:53.937815 +00:00] INFO [src/clipboard.rs:1102] Clipboard listener thread stopped
+[2026-12-19 21:01:53.937819 +00:00] INFO [src/clipboard.rs:1105] Clipboard listener unsubscribed: client-clipboard
+[2026-12-19 21:01:53.938278 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:53.938292 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file
+[2026-12-19 21:01:53.938305 +00:00] INFO [src/client/io_loop.rs:1491] meta: TransferSerde { write_jobs: [], read_jobs: [] }
+[2026-12-19 21:01:53.938339 +00:00] INFO [src/client.rs:4150] Video decoder loop exits
+[2026-12-19 21:01:53.938330 +00:00] INFO [src/client.rs:4180] Audio decoder loop exits
+[2026-12-19 21:01:53.950898 +00:00] DEBUG [src/keyboard.rs:296] [grab] Wait(0x90a7cb282a74b0d9dc7b26356cec2c8): releasing grab
+[2026-12-19 21:01:54.940203 +00:00] DEBUG [src/client/io_loop.rs:270] get cliprdr client for conn_id 2
+[2026-12-19 21:01:54.940514 +00:00] ERROR [libs/hbb_common/src/config.rs:1847] Failed to load peer config '127.0.0.1:21118': Failed to load configuration file
+[2026-12-19 21:01:54.940530 +00:00] ERROR [libs/hbb_common/src/config.rs:727] Failed to load config '/home/runner/.config/rssconnect/RSSConnect_default.toml': Failed to load configuration file

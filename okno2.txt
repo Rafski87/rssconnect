@@ -1,0 +1,5 @@
+
+(rss-zdalna-pomoc:4829): Gtk-WARNING **: 21:00:26.842: Locale not supported by C library.
+	Using the fallback 'C' locale.
+
+(rss-zdalna-pomoc:4829): dbind-WARNING **: 21:00:26.843: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
