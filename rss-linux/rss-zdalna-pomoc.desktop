@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=RSS Remote help
+Name[pl]=RSS Zdalna pomoc
+Comment=Let someone you trust help you on this computer
+Comment[pl]=Pozwól zaufanej osobie pomóc Ci na tym komputerze
+Exec=rss-zdalna-pomoc
+Icon=rss-zdalna-pomoc
+Categories=Network;RemoteAccess;
+Terminal=false
+StartupWMClass=zdalna-pomoc.py

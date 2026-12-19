@@ -22,6 +22,8 @@ pub use self::rendezvous_mediator::*;
 /// cbindgen:ignore
 pub mod common;
 pub mod rss_brand;
+#[cfg(target_os = "linux")]
+pub mod rss_pomoc;
 #[cfg(not(any(target_os = "ios")))]
 pub mod ipc;
 #[cfg(not(any(

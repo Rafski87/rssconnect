@@ -414,6 +414,10 @@ pub fn core_main() -> Option<CoreMainAction> {
             log::info!("start --service");
             crate::start_os_service();
             return None;
+        } else if args[0] == "--rss-pomoc" {
+            #[cfg(target_os = "linux")]
+            crate::rss_pomoc::run();
+            return None;
         } else if args[0] == "--server" {
             log::info!("start --server with user {}", crate::username());
             #[cfg(target_os = "linux")]
