@@ -21,7 +21,7 @@ Architecture: amd64
 Maintainer: RSS Company <office@rsscompany.dev>
 Homepage: https://rsscompany.dev
 Installed-Size: $(du -sk "$P" | cut -f1)
-Depends: python3 (>= 3.7), python3-gi, gir1.2-gtk-3.0, libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, libpulse0, libva2, libva-drm2, libva-x11-2, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0
+Depends: python3 (>= 3.7), python3-gi, gir1.2-gtk-3.0, libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, libpulse0, libva2, libva-drm2, libva-x11-2, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, libegl1, libgles2, libgl1
 Recommends: libayatana-appindicator3-1, gstreamer1.0-pipewire
 Description: RSS Zdalna pomoc (RSS Remote help)
  Pozwala zaufanej osobie pomoc na tym komputerze po podaniu ID i hasla jednorazowego.
