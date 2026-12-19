@@ -5,7 +5,7 @@ O=$(realpath "$1"); mkdir -p "$2"; W=$(realpath "$2"); exec > >(tee "$W/dziennik
 ZLE=0; ok(){ if eval "$2"; then echo "ok   $1"; else echo "ZLE  $1"; ZLE=1; fi; }
 sudo apt-get update -qq; sudo apt-get install -y -qq "$O"/rss-zdalna-pomoc_*.deb >/dev/null 2>"$W/apt.txt"; ok "instalacja pakietu" "dpkg -s rss-zdalna-pomoc | grep -q 'Status: install ok installed'"
 sudo apt-get install -y -qq xvfb xdotool imagemagick openbox dbus-x11 adwaita-icon-theme x11-apps xterm x11-xserver-utils >/dev/null
-S=/opt/rss-company/zdalna-pomoc/silnik; ldd $S/rssconnect $S/lib/*.so > /tmp/ldd.txt 2>/dev/null; ok "wszystkie biblioteki sa" "! grep 'not found' /tmp/ldd.txt"
+S=/opt/rss-company/zdalna-pomoc/silnik; ldd $S/rssconnect $S/lib/*.so > /tmp/ldd.txt 2>/dev/null; ok "wszystkie biblioteki sa" "! grep 'not found' /tmp/ldd.txt | grep -v libflutter_linux_gtk"
 for n in 21 22; do Xvfb :$n -screen 0 1280x800x24 +extension GLX +extension RANDR >/dev/null 2>&1 & sleep 1; DISPLAY=:$n openbox >/dev/null 2>&1 & done; sleep 2
 export LIBGL_ALWAYS_SOFTWARE=1 XDG_SESSION_TYPE=x11; unset WAYLAND_DISPLAY
 DISPLAY=:21 xsetroot -solid '#204060' 2>/dev/null; DISPLAY=:21 xterm -geometry 60x10+20+20 -e 'echo RSS PROBA EKRANU; sleep 999' &

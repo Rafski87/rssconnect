@@ -40,7 +40,8 @@ fn report() {
             "id": Config::get_id(),
             "password": password::temporary_password(),
             "online": hbb_common::config::get_online_state() > 0,
-            "sessions": crate::server::Connection::alive_conns().len(),
+            // Tylko osoby, które podały dobre hasło. Sama próba połączenia to jeszcze nie gość.
+            "sessions": crate::server::AUTHED_CONNS.lock().unwrap().len(),
         })
         .to_string();
         if now != last {
