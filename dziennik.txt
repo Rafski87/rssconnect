@@ -1,0 +1,41 @@
+ok   instalacja pakietu
+ok   wszystkie biblioteki sa
+xterm: cannot load font "-misc-fixed-medium-r-semicondensed--13-120-75-75-c-60-iso10646-1"
+3582
+ok   silnik dziala
+/tmp/rss-pomoc-id72e6vr/rssconnect
+ls: cannot access '/home/runner/.config/rssconnect': No such file or directory
+ok   ustawienia tylko w folderze tymczasowym
+total 16
+drwxr-xr-x 2 runner runner 4096 Dec 19 21:00 .
+drwx------ 3 runner runner 4096 Dec 19 21:00 ..
+-rw------- 1 runner runner 1007 Dec 19 21:00 RSSConnect.toml
+-rw------- 1 runner runner  285 Dec 19 21:00 RSSConnect2.toml
+rendezvous_server = 'rs-ny.rustdesk.com:21116'
+nat_type = 2
+serial = 0
+unlock_pin = ''
+
+[options]
+approve-mode = 'password'
+local-ip-addr = '10.1.0.130'
+av1-test = 'Y'
+verification-method = 'use-temporary-password'
+temporary-password-length = '8'
+allow-numeric-one-time-password = 'Y'
+okno w 355 149
+ok   haslo ma 8 cyfr
+ok   bez serwera z zewnatrz nic nie nasluchuje dla obcych
+--- zamkniecie
+ok   po zamknieciu silnik nie dziala
+ls: cannot access '/tmp/rss-pomoc-*': No such file or directory
+ok   po zamknieciu nic nie zostaje
+--- prawdziwe polaczenie po adresie (wlaczone tylko na czas proby)
+#!/bin/bash
+mkdir -p "$XDG_CONFIG_HOME/rssconnect"; printf "[options]\ndirect-server = 'Y'\n" > "$XDG_CONFIG_HOME/rssconnect/RSSConnect2.toml"; exec /opt/rss-company/zdalna-pomoc/silnik/rssconnect "$@"
+ok   nowe haslo
+LISTEN 0      128                *:21118            *:*          
+ok   po polaczeniu wszystko zamkniete
+--- program pada (kill -9)
+ok   po awarii okna dostep tez sie konczy
+WYNIK: 0

@@ -1,0 +1,14 @@
+[2026-12-19 21:00:35.965001 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/common.rs:118] Successfully set up parent death signal
+[2026-12-19 21:00:35.967849 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/encode.rs:193] GPU support detected - NV: false, AMF: false, Intel: false
+[2026-12-19 21:00:35.968837 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/encode.rs:309] Testing encoder: h264_vaapi
+[2026-12-19 21:00:35.969891 +00:00] ERROR [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/lib.rs:17] [FFMPEG_RAM_ENC] av_hwdevice_ctx_create failed
+[2026-12-19 21:00:35.969908 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/encode.rs:385] Failed to create encoder h264_vaapi
+[2026-12-19 21:00:35.970209 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:169] Linux GPU support detected - NV: false
+[2026-12-19 21:00:35.970217 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:268] Testing decoder: h264 (hwdevice: AV_HWDEVICE_TYPE_VAAPI)
+[2026-12-19 21:00:35.971024 +00:00] ERROR [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/lib.rs:17] [FFMPEG_RAM_DEC] av_hwdevice_ctx_create failed, ret = Generic error in an external library
+[2026-12-19 21:00:35.971041 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:313] Failed to create decoder h264
+[2026-12-19 21:00:35.971046 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:268] Testing decoder: hevc (hwdevice: AV_HWDEVICE_TYPE_VAAPI)
+[2026-12-19 21:00:35.971836 +00:00] ERROR [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/lib.rs:17] [FFMPEG_RAM_DEC] av_hwdevice_ctx_create failed, ret = Generic error in an external library
+[2026-12-19 21:00:35.971853 +00:00] DEBUG [/root/.cargo/git/checkouts/hwcodec-74796a7f8f16bbb9/ec38eba/src/ffmpeg_ram/decode.rs:313] Failed to create decoder hevc
+[2026-12-19 21:00:35.971859 +00:00] DEBUG [libs/scrap/src/common/hwcodec.rs:716] HwCodecConfig { signature: 0, ram_encode: [], ram_decode: [CodecInfo { name: "h264", mc_name: None, format: H264, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }, CodecInfo { name: "hevc", mc_name: None, format: H265, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }] }
+[2026-12-19 21:00:35.971975 +00:00] INFO [src/ipc.rs:2386] send ok

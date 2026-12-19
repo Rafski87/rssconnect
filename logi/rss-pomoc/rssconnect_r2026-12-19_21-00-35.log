@@ -1,0 +1,106 @@
+[2026-12-19 21:00:35.921013 +00:00] WARN [libs/hbb_common/src/config.rs:797] ID is invalid, generating new one
+[2026-12-19 21:00:35.921488 +00:00] INFO [src/server.rs:672] DISPLAY=Ok(":21")
+[2026-12-19 21:00:35.921514 +00:00] INFO [src/server.rs:673] XAUTHORITY=Err(NotPresent)
+[2026-12-19 21:00:35.921624 +00:00] INFO [libs/hbb_common/src/config.rs:1225] Generated id 143537278
+[2026-12-19 21:00:35.922424 +00:00] DEBUG [src/server.rs:876] #tries of ipc service connection: 3
+[2026-12-19 21:00:35.922611 +00:00] WARN [src/common.rs:2842] Failed to bind IPv6 socket: Network is unreachable (os error 101)
+[2026-12-19 21:00:35.922982 +00:00] INFO [src/common.rs:748] Testing nat ...
+[2026-12-19 21:00:35.929235 +00:00] ERROR [src/common.rs:2894] Failed to get public IPv6 address: UDP socket error
+[2026-12-19 21:00:35.945456 +00:00] INFO [src/ipc.rs:776] Started ipc server at path: /tmp/RSSConnect-1001/ipc
+[2026-12-19 21:00:35.955671 +00:00] INFO [src/rendezvous_mediator.rs:1424] Direct server listening on: Some(Ok([::]:21118))
+[2026-12-19 21:00:35.955675 +00:00] INFO [src/rendezvous_mediator.rs:696] start rendezvous mediator of rs-ny.rustdesk.com
+[2026-12-19 21:00:35.956073 +00:00] INFO [src/rendezvous_mediator.rs:417] start udp: rs-ny.rustdesk.com:21116
+[2026-12-19 21:00:35.956667 +00:00] INFO [libs/scrap/src/common/codec.rs:1027] cpu num: 4, cpu loadavg: 0.48, available memory: 14G, codec thread: 2
+[2026-12-19 21:00:35.972047 +00:00] INFO [libs/scrap/src/common/hwcodec.rs:526] set hwcodec config
+[2026-12-19 21:00:35.972060 +00:00] DEBUG [libs/scrap/src/common/hwcodec.rs:527] HwCodecConfig { signature: 0, ram_encode: [], ram_decode: [CodecInfo { name: "h264", mc_name: None, format: H264, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }, CodecInfo { name: "hevc", mc_name: None, format: H265, priority: 3, hwdevice: AV_HWDEVICE_TYPE_NONE }] }
+[2026-12-19 21:00:36.072060 +00:00] DEBUG [libs/hbb_common/src/udp.rs:68] Receive buf size of udp 0.0.0.0:0: Ok(1048576)
+[2026-12-19 21:00:36.073220 +00:00] INFO [src/rendezvous_mediator.rs:1352] register_pk of rs-ny due to key not confirmed
+[2026-12-19 21:00:36.073283 +00:00] INFO [libs/hbb_common/src/config.rs:1286] Generated new keypair for id: 
+[2026-12-19 21:00:36.126589 +00:00] INFO [libs/scrap/src/common/codec.rs:1140] av1 time: key: 28.338725ms, non-key: 10.163564ms, consume: 165.768191ms
+[2026-12-19 21:00:36.132308 +00:00] DEBUG [src/common.rs:776] Got nat response from rs-ny.rustdesk.com:21116: port=7296
+[2026-12-19 21:00:36.171311 +00:00] DEBUG [libs/hbb_common/src/config.rs:1138] Update rendezvous_server in config to rs-ny.rustdesk.com:21116
+[2026-12-19 21:00:36.171329 +00:00] DEBUG [libs/hbb_common/src/config.rs:1139] {"rs-ny.rustdesk.com:21116": 98102}
+[2026-12-19 21:00:36.171779 +00:00] DEBUG [src/rendezvous_mediator.rs:463] Latency of rs-ny.rustdesk.com:21116: 98.102ms
+[2026-12-19 21:00:36.223774 +00:00] INFO [src/server.rs:978] #1 try: failed to connect to ipc_service
+[2026-12-19 21:00:36.359646 +00:00] DEBUG [src/common.rs:776] Got nat response from rs-ny.rustdesk.com:21115: port=7297
+[2026-12-19 21:00:36.360145 +00:00] INFO [src/common.rs:795] Tested nat type: SYMMETRIC in 437.128327ms
+[2026-12-19 21:00:36.824577 +00:00] INFO [src/server.rs:978] #2 try: failed to connect to ipc_service
+[2026-12-19 21:00:36.955070 +00:00] INFO [libs/scrap/src/common/hwcodec.rs:745] Check hwcodec config, exit with: exit status: 0
+[2026-12-19 21:00:37.725928 +00:00] INFO [src/server.rs:978] #3 try: failed to connect to ipc_service
+[2026-12-19 21:00:37.725947 +00:00] WARN [src/server.rs:986] skipped config sync
+[2026-12-19 21:01:30.459119 +00:00] INFO [src/rendezvous_mediator.rs:1453] direct access from [::ffff:127.0.0.1]:37563
+[2026-12-19 21:01:30.459673 +00:00] DEBUG [src/server/connection.rs:1602] #806 Connection opened from 127.0.0.1:37563.
+[2026-12-19 21:01:48.244659 +00:00] INFO [src/server/connection.rs:5561] #806 Connection closed: Reset by the peer
+[2026-12-19 21:01:48.244752 +00:00] INFO [src/server/connection.rs:1336] #806 connection loop exited
+[2026-12-19 21:01:48.244838 +00:00] DEBUG [src/server/connection.rs:1428] post_seq_loop exited
+[2026-12-19 21:01:48.255651 +00:00] INFO [libs/libxdo-sys-stub/src/lib.rs:114] libxdo-sys Loaded libxdo.so.3
+[2026-12-19 21:01:48.256346 +00:00] INFO [libs/enigo/src/linux/xdo.rs:100] xdo context created successfully
+[2026-12-19 21:01:48.256677 +00:00] INFO [libs/enigo/src/linux/xdo.rs:72] X11 pointer has 10 buttons, side buttons supported
+[2026-12-19 21:01:48.256685 +00:00] DEBUG [src/server/connection.rs:1421] Input thread exited
+[2026-12-19 21:01:51.918690 +00:00] INFO [src/rendezvous_mediator.rs:1453] direct access from [::ffff:127.0.0.1]:38367
+[2026-12-19 21:01:51.918833 +00:00] DEBUG [src/server/connection.rs:1602] #807 Connection opened from 127.0.0.1:38367.
+[2026-12-19 21:01:51.921026 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-19 21:01:51.921290 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:382] perform;
+[2026-12-19 21:01:51.921308 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:935] write_command; command=Auth(Some(External), Some([49, 48, 48, 49]))
+[2026-12-19 21:01:51.921333 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-19 21:01:51.921465 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:935] write_command; command=NegotiateUnixFD
+[2026-12-19 21:01:51.921505 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-19 21:01:51.921516 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:935] write_command; command=Begin
+[2026-12-19 21:01:51.921859 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/socket_reader.rs:33] socket reader;
+[2026-12-19 21:01:51.922447 +00:00] INFO [src/platform/linux.rs:3227] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ScreenSaver was not provided by any .service files)
+[2026-12-19 21:01:51.922845 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:382] perform;
+[2026-12-19 21:01:51.922873 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:935] write_command; command=Auth(Some(External), Some([49, 48, 48, 49]))
+[2026-12-19 21:01:51.922886 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-19 21:01:51.922962 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:935] write_command; command=NegotiateUnixFD
+[2026-12-19 21:01:51.922982 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-19 21:01:51.923022 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/handshake.rs:935] write_command; command=Begin
+[2026-12-19 21:01:51.923102 +00:00] INFO [/root/.cargo/registry/src/github.com-1ecc6299db9ec823/zbus-3.15.2/src/socket_reader.rs:33] socket reader;
+[2026-12-19 21:01:51.942938 +00:00] INFO [src/platform/linux.rs:3187] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name org.gnome.SessionManager was not provided by any .service files; org.freedesktop.PowerManagement: The name org.freedesktop.PowerManagement was not provided by any .service files)
+[2026-12-19 21:01:51.952943 +00:00] INFO [src/server/connection.rs:2260] peer info supported_encoding: SupportedEncoding { h264: false, h265: false, vp8: true, av1: true, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h265: false, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-19 21:01:51.966985 +00:00] INFO [libs/scrap/src/common/codec.rs:172] update:Update(807, SupportedDecoding { ability_vp9: 1, ability_h264: 1, ability_h265: 1, prefer: Auto, ability_vp8: 1, ability_av1: 1, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h265: false, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })
+[2026-12-19 21:01:51.967102 +00:00] INFO [libs/scrap/src/common/codec.rs:314] usable: vp8=true, av1=true, h264=false, h265=false
+[2026-12-19 21:01:51.967109 +00:00] INFO [libs/scrap/src/common/codec.rs:317] connection count: 1, used preference: Auto, encoder: AV1
+[2026-12-19 21:01:51.967164 +00:00] INFO [src/server/connection.rs:5095] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: NotSet, disable_clipboard: NotSet, enable_file_transfer: Yes, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 1, ability_h264: 1, ability_h265: 1, prefer: Auto, ability_vp8: 1, ability_av1: 1, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h265: false, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-19 21:01:51.967179 +00:00] INFO [libs/scrap/src/common/codec.rs:172] update:Update(807, SupportedDecoding { ability_vp9: 1, ability_h264: 1, ability_h265: 1, prefer: Auto, ability_vp8: 1, ability_av1: 1, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h265: false, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })
+[2026-12-19 21:01:51.967249 +00:00] INFO [libs/scrap/src/common/codec.rs:314] usable: vp8=true, av1=true, h264=false, h265=false
+[2026-12-19 21:01:51.967254 +00:00] INFO [libs/scrap/src/common/codec.rs:317] connection count: 1, used preference: Auto, encoder: AV1
+[2026-12-19 21:01:51.967477 +00:00] DEBUG [src/server/service.rs:305] Enter monitor0 service inner loop
+[2026-12-19 21:01:51.967512 +00:00] INFO [src/server/video_service.rs:1043] new video service: monitor0
+[2026-12-19 21:01:51.968091 +00:00] INFO [src/platform/linux.rs:292] xdo context created successfully
+[2026-12-19 21:01:51.978843 +00:00] DEBUG [src/server/video_service.rs:487] #displays=1, current=0, origin: (0, 0), width=1280, height=800, cpus=2/4, name:screen
+[2026-12-19 21:01:51.978857 +00:00] DEBUG [src/server/video_service.rs:516] Try create capturer with capturer privacy mode id 0
+[2026-12-19 21:01:51.978861 +00:00] DEBUG [src/server/video_service.rs:365] Create capturer from scrap
+[2026-12-19 21:01:51.978886 +00:00] INFO [libs/scrap/src/common/codec.rs:135] new encoder: AOM(AomEncoderConfig { width: 1280, height: 800, quality: 0.67, keyframe_interval: None }), i444: false
+[2026-12-19 21:01:51.979085 +00:00] INFO [libs/scrap/src/common/codec.rs:1027] cpu num: 4, cpu loadavg: 0.9, available memory: 14G, codec thread: 2
+[2026-12-19 21:01:51.980602 +00:00] INFO [src/server/video_service.rs:707] initial quality: 0.67
+[2026-12-19 21:01:51.986577 +00:00] INFO [src/server/service.rs:196] Call snapshot of mouse_cursor service
+[2026-12-19 21:01:51.989904 +00:00] INFO [src/server/service.rs:196] Call snapshot of monitor0 service
+[2026-12-19 21:01:51.991995 +00:00] DEBUG [src/server/service.rs:305] Enter clipboard service inner loop
+[2026-12-19 21:01:51.992039 +00:00] INFO [src/clipboard.rs:1026] Subscribe clipboard listener: clipboard
+[2026-12-19 21:01:51.992048 +00:00] INFO [src/clipboard.rs:1036] Start clipboard listener thread
+[2026-12-19 21:01:51.992198 +00:00] INFO [src/clipboard.rs:1062] Clipboard listener thread started
+[2026-12-19 21:01:51.992208 +00:00] INFO [src/clipboard.rs:1065] Clipboard listener subscribed: clipboard
+[2026-12-19 21:01:51.992187 +00:00] DEBUG [src/clipboard.rs:1118] Clipboard listener started
+[2026-12-19 21:01:51.992700 +00:00] DEBUG [src/server/service.rs:305] Enter audio service inner loop
+[2026-12-19 21:01:51.992813 +00:00] DEBUG [src/server/service.rs:305] Enter display service inner loop
+[2026-12-19 21:01:51.992845 +00:00] INFO [src/server/service.rs:196] Call snapshot of display service
+[2026-12-19 21:01:51.996856 +00:00] DEBUG [src/server/service.rs:305] Enter file-clipboard service inner loop
+[2026-12-19 21:01:51.997288 +00:00] INFO [libs/clipboard/src/platform/unix/fuse/mod.rs:132] mounting clipboard FUSE to /tmp/RSSConnect-1001/cliprdr-server
+[2026-12-19 21:01:51.997308 +00:00] INFO [/root/.cargo/git/checkouts/fuser-20e4c6f9e44b2c5f/a3c0bab/src/session.rs:84] Mounting /tmp/RSSConnect-1001/cliprdr-server
+[2026-12-19 21:01:52.003679 +00:00] DEBUG [/root/.cargo/git/checkouts/fuser-20e4c6f9e44b2c5f/a3c0bab/src/mnt/fuse_pure.rs:285] fusermount: 
+[2026-12-19 21:01:52.003695 +00:00] DEBUG [/root/.cargo/git/checkouts/fuser-20e4c6f9e44b2c5f/a3c0bab/src/mnt/fuse_pure.rs:286] fusermount: 
+[2026-12-19 21:01:52.004327 +00:00] INFO [src/clipboard.rs:1026] Subscribe clipboard listener: file-clipboard
+[2026-12-19 21:01:52.004342 +00:00] INFO [src/clipboard.rs:1065] Clipboard listener subscribed: file-clipboard
+[2026-12-19 21:01:52.004578 +00:00] DEBUG [/root/.cargo/git/checkouts/fuser-20e4c6f9e44b2c5f/a3c0bab/src/request.rs:55] FUSE(  2) ino 0x0000000000000000 INIT kernel ABI 7.39, capabilities 0x73fffffb, max readahead 131072
+[2026-12-19 21:01:52.004629 +00:00] DEBUG [/root/.cargo/git/checkouts/fuser-20e4c6f9e44b2c5f/a3c0bab/src/request.rs:145] INIT response: ABI 7.18, flags 0x21, max readahead 131072, max write 16777216
+[2026-12-19 21:01:52.008169 +00:00] INFO [src/server/display_service.rs:724] Displays changed
+[2026-12-19 21:01:52.061441 +00:00] INFO [src/server/video_service.rs:769] switch to refresh
+[2026-12-19 21:01:52.062772 +00:00] INFO [src/server/video_service.rs:1055] stop video service: monitor0
+[2026-12-19 21:01:52.062790 +00:00] ERROR [src/server/service.rs:308] Error of monitor0 service: SWITCH
+[2026-12-19 21:01:52.152953 +00:00] DEBUG [src/server/service.rs:305] Enter monitor0 service inner loop
+[2026-12-19 21:01:52.152985 +00:00] INFO [src/server/video_service.rs:1043] new video service: monitor0
+[2026-12-19 21:01:52.163043 +00:00] DEBUG [src/server/video_service.rs:487] #displays=1, current=0, origin: (0, 0), width=1280, height=800, cpus=2/4, name:screen
+[2026-12-19 21:01:52.163060 +00:00] DEBUG [src/server/video_service.rs:516] Try create capturer with capturer privacy mode id 0
+[2026-12-19 21:01:52.163065 +00:00] DEBUG [src/server/video_service.rs:365] Create capturer from scrap
+[2026-12-19 21:01:52.163097 +00:00] INFO [libs/scrap/src/common/codec.rs:135] new encoder: AOM(AomEncoderConfig { width: 1280, height: 800, quality: 0.67, keyframe_interval: None }), i444: false
+[2026-12-19 21:01:52.163842 +00:00] INFO [src/server/video_service.rs:707] initial quality: 0.67
