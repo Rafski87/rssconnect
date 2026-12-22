@@ -31,6 +31,26 @@ pub fn open_panel() -> bool {
     exe.is_file() && std::process::Command::new(exe).spawn().is_ok()
 }
 
+/// Linux: program RSS Remote Office Connect z pakietu .deb lub AppImage. Gdy go nie ma, zwraca false.
+#[cfg(target_os = "linux")]
+pub fn open_panel() -> bool {
+    let exe = std::path::Path::new(LINUX_PANEL);
+    exe.is_file() && std::process::Command::new(exe).spawn().is_ok()
+}
+
+#[cfg(target_os = "linux")]
+const LINUX_PANEL: &str = "/usr/bin/rss-remote-office-connect";
+
+#[cfg(target_os = "linux")]
+fn brand_file(name: &str) -> Option<std::path::PathBuf> {
+    let dir = std::env::var_os("XDG_CONFIG_HOME")
+        .filter(|d| !d.is_empty())
+        .map(std::path::PathBuf::from)
+        .or_else(|| std::env::var_os("HOME").map(|h| std::path::Path::new(&h).join(".config")))?;
+    Some(dir.join("RSS Company/Remote Office Connect").join(name))
+}
+
+#[cfg(not(target_os = "linux"))]
 fn brand_file(name: &str) -> Option<std::path::PathBuf> {
     let dir = std::env::var_os("APPDATA")?;
     Some(
